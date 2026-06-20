@@ -1,0 +1,7 @@
+{
+  "name": "appTresMenus",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
